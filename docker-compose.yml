@@ -1,4 +1,4 @@
-odoo_dev_Jorgeservices:
+services:
 #Definimos el servicio Web, en este caso Odoo
   odoo_dev_Jorge:
     #Indicamos que imagen de Docker Hub utilizaremos
